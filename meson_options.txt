@@ -1,0 +1,2 @@
+option('docs', type: 'feature', value: 'auto', description: 'Build the documentation with Sphinx')
+option('tests', type: 'feature', value: 'auto', description: 'Run the test suite with pytest')

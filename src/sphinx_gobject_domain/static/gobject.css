@@ -1,0 +1,9 @@
+.gobject-annotation {
+  font-style: italic;
+  opacity: 0.85;
+}
+
+abbr.gobject-annotation {
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
